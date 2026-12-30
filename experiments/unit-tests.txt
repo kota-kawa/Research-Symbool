@@ -98,13 +98,13 @@ ok 16 - conditional not reversible
 # Subtest: cyclic taxonomy
 ok 17 - cyclic taxonomy
   ---
-  duration_ms: 0.887717
+  duration_ms: 0.887628
   type: 'test'
   ...
 # Subtest: explicit disjunction
 ok 18 - explicit disjunction
   ---
-  duration_ms: 0.184017
+  duration_ms: 0.184037
   type: 'test'
   ...
 # Subtest: disjunction unknown
