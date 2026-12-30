@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: demo-0
+ok 1 - demo-0
+  ---
+  duration_ms: 10.879139
+  type: 'test'
+  ...
+# Subtest: demo-1
+ok 2 - demo-1
+  ---
+  duration_ms: 1.234971
+  type: 'test'
+  ...
+# Subtest: demo-2
+ok 3 - demo-2
+  ---
+  duration_ms: 0.520635
+  type: 'test'
+  ...
+# Subtest: demo-3
+ok 4 - demo-3
+  ---
+  duration_ms: 1.23412
+  type: 'test'
+  ...
+# Subtest: demo-4
+ok 5 - demo-4
+  ---
+  duration_ms: 0.654657
+  type: 'test'
+  ...
+# Subtest: demo-5
+ok 6 - demo-5
+  ---
+  duration_ms: 1.806803
+  type: 'test'
+  ...
+# Subtest: demo-6
+ok 7 - demo-6
+  ---
+  duration_ms: 0.949251
+  type: 'test'
+  ...
+# Subtest: demo-7
+ok 8 - demo-7
+  ---
+  duration_ms: 0.559493
+  type: 'test'
+  ...
+# Subtest: demo-8
+ok 9 - demo-8
+  ---
+  duration_ms: 0.559373
+  type: 'test'
+  ...
+# Subtest: demo-9
+ok 10 - demo-9
+  ---
+  duration_ms: 4.237527
+  type: 'test'
+  ...
+# Subtest: novel predicates
+ok 11 - novel predicates
+  ---
+  duration_ms: 0.873576
+  type: 'test'
+  ...
+# Subtest: converse not licensed
+ok 12 - converse not licensed
+  ---
+  duration_ms: 1.282553
+  type: 'test'
+  ...
+# Subtest: negative universal
+ok 13 - negative universal
+  ---
+  duration_ms: 0.741738
+  type: 'test'
+  ...
+# Subtest: contradiction
+ok 14 - contradiction
+  ---
+  duration_ms: 0.162455
+  type: 'test'
+  ...
+# Subtest: unknown
+ok 15 - unknown
+  ---
+  duration_ms: 0.129425
+  type: 'test'
+  ...
+# Subtest: conditional not reversible
+ok 16 - conditional not reversible
+  ---
+  duration_ms: 0.264038
+  type: 'test'
+  ...
+# Subtest: cyclic taxonomy
+ok 17 - cyclic taxonomy
+  ---
+  duration_ms: 0.887717
+  type: 'test'
+  ...
+# Subtest: explicit disjunction
+ok 18 - explicit disjunction
+  ---
+  duration_ms: 0.184017
+  type: 'test'
+  ...
+# Subtest: disjunction unknown
+ok 19 - disjunction unknown
+  ---
+  duration_ms: 0.174273
+  type: 'test'
+  ...
+# Subtest: scope
+ok 20 - scope
+  ---
+  duration_ms: 0.146321
+  type: 'test'
+  ...
+# Subtest: currency
+ok 21 - currency
+  ---
+  duration_ms: 0.538081
+  type: 'test'
+  ...
+# Subtest: strict order
+ok 22 - strict order
+  ---
+  duration_ms: 0.329847
+  type: 'test'
+  ...
+# Subtest: equal amount
+ok 23 - equal amount
+  ---
+  duration_ms: 0.213962
+  type: 'test'
+  ...
+# Subtest: units
+ok 24 - units
+  ---
+  duration_ms: 0.246522
+  type: 'test'
+  ...
+# Subtest: explicit beats default
+ok 25 - explicit beats default
+  ---
+  duration_ms: 0.163486
+  type: 'test'
+  ...
+# Subtest: no global time
+ok 26 - no global time
+  ---
+  duration_ms: 0.146671
+  type: 'test'
+  ...
+# Subtest: verb inflection
+ok 27 - verb inflection
+  ---
+  duration_ms: 0.358731
+  type: 'test'
+  ...
+# Subtest: permission scope
+ok 28 - permission scope
+  ---
+  duration_ms: 0.230137
+  type: 'test'
+  ...
+# Subtest: negative question
+ok 29 - negative question
+  ---
+  duration_ms: 0.13255
+  type: 'test'
+  ...
+# Subtest: forced response not resolved
+ok 30 - forced response not resolved
+  ---
+  duration_ms: 0.497269
+  type: 'test'
+  ...
+# Subtest: bounded search
+ok 31 - bounded search
+  ---
+  duration_ms: 0.212851
+  type: 'test'
+  ...
+# Subtest: unique rule identifiers
+ok 32 - unique rule identifiers
+  ---
+  duration_ms: 0.123906
+  type: 'test'
+  ...
+# Subtest: valid benchmark import
+ok 33 - valid benchmark import
+  ---
+  duration_ms: 0.486283
+  type: 'test'
+  ...
+# Subtest: reject unsupported label
+ok 34 - reject unsupported label
+  ---
+  duration_ms: 0.308585
+  type: 'test'
+  ...
+# Subtest: splits disjoint surface strings
+ok 35 - splits disjoint surface strings
+  ---
+  duration_ms: 1.735546
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 103.054487
