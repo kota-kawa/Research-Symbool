@@ -1,0 +1,15 @@
+{
+  "mode": "offline Chromium, HTML injected via set_content because file navigation was blocked by host policy",
+  "checks": {
+    "initial": true,
+    "default": true,
+    "conflict": true,
+    "forced": true,
+    "proof": true,
+    "knowledge": true,
+    "benchmark": true,
+    "scaling": true
+  },
+  "errors": [],
+  "requests": []
+}
